@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="UTF-8">
+	<title>Insert title here</title>
+</head>
+<body>
+	<h1 th:text="#{content.title}">Thymeleaf Page</h1>
+	<p>テキストを入力してください</p>
+	<form action="/submit" method="post">
+		<input type="text" name="inputText">
+		<button type="submit">送信</button>
+	</form>
+</body>
+</html>
